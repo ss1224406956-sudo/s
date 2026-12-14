@@ -1,0 +1,6 @@
+{
+  "name": "霓虹九区 · 赛博像素小镇沙盘",
+  "description": "2.5D 俯视角像素霓虹赛博小镇交互沙盘，内置 14 名自主生活的智能 NPC，支持上帝视角实时对话与自定义事件推演。",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
